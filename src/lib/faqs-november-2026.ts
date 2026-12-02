@@ -304,4 +304,52 @@ export const NOVEMBER_2026_FAQS: Faq[] = [
     answer:
       "Start with IT infrastructure: networking, Windows Server, Active Directory, Microsoft 365 security and Azure identity. Work one to two years as a System, Network or Cloud Administrator, then move into SOC analyst or security engineering roles with security certifications. Employers expect these foundations even for entry-level security jobs.",
   },
+  {
+    category: "Getting Started",
+    question: "How do I choose a study abroad consultant in Kerala?",
+    answer:
+      "Choose a consultancy with an office you can visit, a written list of included services, transparent fees, honest advice about which countries fit your profile and budget, a visa track record for your target country, and education loan support. Avoid anyone who guarantees visas or suggests hiding gaps or backlogs. Students anywhere in Kerala can work with Versa Global's Kochi office remotely.",
+  },
+  {
+    category: "Costs, Loans & Scholarships",
+    question: "Which is the cheapest country to study abroad for Indian students in 2027?",
+    answer:
+      "Counting tuition and living costs, Germany (no tuition at most public universities), Italy (income-based fees and DSU scholarships), France (low public university fees), Poland and Malaysia are among the most affordable. Living costs vary sharply by city, and Germany requires proof of funds through a blocked account.",
+  },
+  {
+    category: "Applications & Tests",
+    question: "Can I study abroad with backlogs?",
+    answer:
+      "Often, yes. Many universities in the UK, Ireland, Australia, Canada and Europe assess your final grade and the number of backlogs rather than rejecting all applicants who had them, especially if they were cleared and later results improved. Each university sets its own limits, and backlogs must always be declared honestly.",
+  },
+  {
+    category: "Visas & Work Rights",
+    question: "Which countries are best for PR after studying?",
+    answer:
+      "Germany, Canada, Australia, New Zealand and Ireland offer the clearest student-to-work-to-residence routes for Indian students, each with conditions such as skilled employment, language ability and points tests. The UK Graduate Route reduces to 18 months from January 2027. No country guarantees PR after study, and rules change frequently.",
+  },
+  {
+    category: "Applications & Tests",
+    question: "When is the Germany summer semester 2027 deadline?",
+    answer:
+      "Many German universities set summer semester 2027 deadlines around 15 January 2027, with applications opening around 1 December 2026, but some close in December and others later. The semester starts in April. Fewer master's programmes admit in summer, so check each programme's official page.",
+  },
+  {
+    category: "Applications & Tests",
+    question: "Can I study abroad after a gap year?",
+    answer:
+      "Yes. Gaps of one or more years are accepted when you can explain and document them — work experience, exam preparation, family or health reasons, or courses completed. Address the gap briefly in your SOP and show how it connects to your chosen course.",
+  },
+  {
+    category: "Dubai IT Program",
+    question: "Should I study in Dubai or join the Dubai IT program?",
+    answer:
+      "Study at a Dubai university if you need a full degree and can invest AED 35,000–90,000 or more a year. Join the Dubai IT program if you already have a degree or diploma and want a Gulf IT job quickly — it costs AED 23,500 in total, takes 4.5–6 months, includes three certification exams and comes with job-assurance support.",
+  },
+  {
+    category: "Dubai IT Program",
+    question: "Which jobs have Versa Global's Dubai IT program students been placed in?",
+    answer:
+      "Recent learners have been placed in Dubai as IT Support, IT Support Engineer, Technical Support Engineer, Desktop Support Engineer, Junior IT Administrator, IT Administrator, System Support, IT System Engineer, IT Engineer and Network Engineer, including students who moved from the UK to the UAE. 60+ students have been placed in GCC countries so far.",
+  },
 ]
