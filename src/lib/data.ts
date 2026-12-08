@@ -7,11 +7,13 @@ import { DUBAI_PROGRAM_SEARCH_POSTS } from "@/lib/blog-dubai-program-search"
 import { DUBAI_PROGRAM_SEARCH_POSTS_2 } from "@/lib/blog-dubai-program-search-2"
 import { DUBAI_PROGRAM_SEARCH_POSTS_3 } from "@/lib/blog-dubai-program-search-3"
 import { DECEMBER_2026_POSTS } from "@/lib/blog-december-2026"
+import { DECEMBER_2026_WEEK2_POSTS } from "@/lib/blog-december-2026-week2"
 import { COUNTRY_GUIDE_POSTS } from "@/lib/blog-countries-2026"
 import { COURSE_AND_WEEKLY_POSTS } from "@/lib/blog-courses-2026"
 import { BLOG_KEYWORDS } from "@/lib/blog-keywords"
 import { OCTOBER_2026_FAQS } from "@/lib/faqs-october-2026"
 import { NOVEMBER_2026_FAQS } from "@/lib/faqs-november-2026"
+import { DECEMBER_2026_FAQS } from "@/lib/faqs-december-2026"
 import { NEW_DESTINATIONS } from "@/lib/destinations-extra"
 
 export const SITE = {
@@ -669,6 +671,7 @@ export const CAREER_PROGRAMS: CareerProgram[] = [
 const withKeywords = (posts: BlogPost[]) => posts.map((p) => (BLOG_KEYWORDS[p.slug] ? { ...p, keywords: BLOG_KEYWORDS[p.slug] } : p))
 
 export const BLOG_POSTS: BlogPost[] = [
+  ...DECEMBER_2026_WEEK2_POSTS,
   ...DECEMBER_2026_POSTS,
   ...DUBAI_PROGRAM_SEARCH_POSTS_3,
   ...DUBAI_PROGRAM_SEARCH_POSTS_2,
@@ -1527,6 +1530,7 @@ export const FAQS: Faq[] = [
   },
   ...OCTOBER_2026_FAQS,
   ...NOVEMBER_2026_FAQS,
+  ...DECEMBER_2026_FAQS,
 ]
 
 export const SCHEMES = [
